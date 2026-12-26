@@ -1,0 +1,17 @@
+{
+ "name": "rosb_behaviortree",
+ "group": "NAV_N",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "every tree runs as documented",
+ "metric": "trees with identical ticks",
+ "value": 1.0,
+ "chance": 0.204,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.0,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-26 08:55",
+ "notes": "BehaviorTree.CPP v3 (Faconti), ROS 2 Humble package behaviortree_cpp_v3; 500 trees, 5198 leaves, 1379 ticks, 0 trees differ; tick results and ticks per leaf compared; 2 s CPU; seed 777"
+}
